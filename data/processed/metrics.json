@@ -1,0 +1,154 @@
+{
+  "cleaning_report": {
+    "raw_rows": 541909,
+    "exact_duplicates_removed": 5268,
+    "cancellation_rows_removed": 9251,
+    "cancellation_invoices": 3836,
+    "non_positive_quantity_removed": 1336,
+    "non_positive_price_removed": 1176,
+    "non_product_rows_removed": 2338,
+    "non_product_revenue_removed_gbp": 394891.481,
+    "clean_rows": 522540,
+    "clean_revenue_gbp": 10247219.322999997,
+    "rows_missing_customer_id": 131387
+  },
+  "raw": {
+    "rows": 541909,
+    "columns": [
+      "InvoiceNo",
+      "StockCode",
+      "Description",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "date_min": "2010-12-01 08:26:00",
+    "date_max": "2011-12-09 12:50:00",
+    "missing_customer_id": 135080,
+    "missing_customer_id_%": 24.926694334288598,
+    "missing_description": 1454,
+    "countries": 38
+  },
+  "sales": {
+    "revenue_gbp": 10247219.322999997,
+    "invoices": 19773,
+    "customers_identified": 4334,
+    "products": 3908,
+    "units_sold": 5561387,
+    "peak_month": "2011-11-01",
+    "peak_month_revenue_gbp": 1452115.98,
+    "top10_product_revenue_share_%": 9.43656917569422,
+    "top100_product_revenue_share_%": 32.11270615252742,
+    "uk_revenue_share_%": 85.13962078881133,
+    "non_uk_countries": 37,
+    "saturday_invoices": 0,
+    "peak_hour": 12
+  },
+  "cancellations": {
+    "lines": 9251,
+    "invoices": 3836,
+    "product_cancellation_value_gbp": -475901.16000000003,
+    "product_cancellation_vs_gross_sales_%": 4.6441980502148
+  },
+  "customer_behaviour": {
+    "identified_customers": 4334,
+    "revenue_with_customer_id_gbp": 8737227.643000003,
+    "revenue_with_customer_id_share_%": 85.26437629171456,
+    "one_time_customers": 1505,
+    "one_time_customer_share_%": 34.72542685740655,
+    "repeat_customer_revenue_share_%": 92.82832121809237,
+    "top_10pct_customer_revenue_share_%": 61.37477571957547,
+    "median_invoices_per_customer": 2.0,
+    "mean_invoices_per_customer": 4.2459621596677435,
+    "median_customer_spend_gbp": 662.565,
+    "mean_customer_spend_gbp": 2015.9731525149975,
+    "median_invoice_value_gbp": 302.20000000000005,
+    "mean_invoice_value_gbp": 518.2430244778233,
+    "median_lines_per_invoice": 15.0,
+    "median_units_per_invoice": 152.0
+  },
+  "rfm_segments": [
+    {
+      "Segment": "Champions",
+      "Customers": 1030,
+      "Revenue": 5706300.451,
+      "MedianRecency": 11.0,
+      "MedianFrequency": 7.0,
+      "MedianMonetary": 2428.17,
+      "CustomerShare_%": 23.76557452699585,
+      "RevenueShare_%": 65.31019545509626
+    },
+    {
+      "Segment": "Loyal Customers",
+      "Customers": 593,
+      "Revenue": 1062503.73,
+      "MedianRecency": 40.0,
+      "MedianFrequency": 3.0,
+      "MedianMonetary": 1164.55,
+      "CustomerShare_%": 13.682510383017998,
+      "RevenueShare_%": 12.160650648163502
+    },
+    {
+      "Segment": "Hibernating",
+      "Customers": 1330,
+      "Revenue": 672509.032,
+      "MedianRecency": 208.0,
+      "MedianFrequency": 1.0,
+      "MedianMonetary": 308.81000000000006,
+      "CustomerShare_%": 30.687586525149978,
+      "RevenueShare_%": 7.697052880827636
+    },
+    {
+      "Segment": "Potential Loyalists",
+      "Customers": 286,
+      "Revenue": 348683.67,
+      "MedianRecency": 16.5,
+      "MedianFrequency": 2.0,
+      "MedianMonetary": 500.045,
+      "CustomerShare_%": 6.598984771573605,
+      "RevenueShare_%": 3.9907815642110998
+    },
+    {
+      "Segment": "Can't Lose Them",
+      "Customers": 141,
+      "Revenue": 324972.92,
+      "MedianRecency": 104.0,
+      "MedianFrequency": 5.0,
+      "MedianMonetary": 1810.77,
+      "CustomerShare_%": 3.253345639132441,
+      "RevenueShare_%": 3.719405437036523
+    },
+    {
+      "Segment": "At Risk",
+      "Customers": 234,
+      "Revenue": 295954.06,
+      "MedianRecency": 128.0,
+      "MedianFrequency": 3.0,
+      "MedianMonetary": 687.5050000000001,
+      "CustomerShare_%": 5.399169358560221,
+      "RevenueShare_%": 3.387276514846324
+    },
+    {
+      "Segment": "Promising",
+      "Customers": 476,
+      "Revenue": 243253.56,
+      "MedianRecency": 53.0,
+      "MedianFrequency": 1.0,
+      "MedianMonetary": 370.44000000000005,
+      "CustomerShare_%": 10.982925703737886,
+      "RevenueShare_%": 2.784104637526382
+    },
+    {
+      "Segment": "New Customers",
+      "Customers": 244,
+      "Revenue": 83050.22,
+      "MedianRecency": 19.0,
+      "MedianFrequency": 1.0,
+      "MedianMonetary": 228.14999999999998,
+      "CustomerShare_%": 5.629903091832026,
+      "RevenueShare_%": 0.9505328622922776
+    }
+  ]
+}
