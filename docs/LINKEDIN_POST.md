@@ -1,12 +1,12 @@
 # LinkedIn post — FINAL, ready for Osaba's approval to post
 
-Repository: https://github.com/Osaba31/ecommerce-sales-customer-insights
-(published and verified 22 Dec 2026; every statistic below re-verified
-against the executed notebook and `data/processed/metrics.json`)
+(Published and verified 22 Dec 2026; every statistic below re-verified
+against the executed notebook and `data/processed/metrics.json`. The post
+contains exactly one direct repository URL.)
 
 ## Post text (copy-paste ready)
 
-📊 I analysed 541,909 real e-commerce transactions — and one of the most valuable lessons was learning which numbers need context before they can be trusted.
+📊 I analysed 541,909 transaction records — and one of the most valuable lessons was learning which numbers need context before they can be trusted.
 
 As part of my MSc in Data Science at Arden University Berlin, I completed a portfolio project using the UCI Online Retail dataset, which contains one year of transactions from a UK-based online gift retailer (December 2010 – December 2011).
 
@@ -20,7 +20,7 @@ Using Python (Pandas, NumPy, Matplotlib and Seaborn) in a Jupyter Notebook, I cl
 • The United Kingdom accounted for 85.1% of revenue. Germany showed a broader identified customer base (94 customers) than the Netherlands (9), highlighting an opportunity for further market analysis.
 • The second-highest product by revenue generated £168k from a single invoice — a useful reminder that revenue rankings need context before they are used for business decisions.
 
-🧪 With my previous experience as a Software QA Engineer, I approached the dataset with a strong focus on data quality. I found that 24.9% of rows were missing a CustomerID, there were 5,268 exact duplicate rows, and product cancellations totalled approximately £476k. Documenting these issues, rather than hiding them, helped me produce more reliable and transparent conclusions.
+🧪 With my previous experience as a Software QA Engineer, I approached the dataset with a strong focus on data quality. I found that 24.9% of rows were missing a CustomerID. I also identified 5,268 exact duplicate rows and cancellation invoice lines representing approximately £475.9k in recorded transaction value. Documenting these issues, rather than hiding them, helped me produce more reliable and transparent conclusions.
 
 The complete project, including the executed notebook, reusable Python scripts, charts and learning guide, is available on GitHub:
 https://github.com/Osaba31/ecommerce-sales-customer-insights
