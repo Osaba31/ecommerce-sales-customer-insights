@@ -1,53 +1,42 @@
-# LinkedIn post — DRAFT (do not publish without Osaba's approval)
+# LinkedIn post — FINAL, ready for Osaba's approval to post
 
-## Suggested post text
+Repository: https://github.com/Osaba31/ecommerce-sales-customer-insights
+(published and verified 22 Dec 2026)
 
-📊 I analysed 541,909 real e-commerce transactions — and the most important
-lesson was not a chart. It was learning which numbers *not* to trust.
+## Post text (copy-paste ready)
 
-As part of my MSc in Data Science at Arden University Berlin, I built a
-complete portfolio project using the UCI Online Retail dataset: one year of
-transactions from a UK-based online gift retailer (Dec 2010 – Dec 2011).
+📊 I analysed 541,909 real e-commerce transactions — and the most important lesson was not a chart. It was learning which numbers *not* to trust.
 
-Using Python (Pandas, NumPy, Matplotlib, Seaborn) in a Jupyter Notebook, I
-cleaned the data, explored sales trends, and segmented customers with RFM
-analysis.
+As part of my MSc in Data Science at Arden University Berlin, I built a complete portfolio project using the UCI Online Retail dataset: one year of transactions from a UK-based online gift retailer (Dec 2010 – Dec 2011).
+
+Using Python (Pandas, NumPy, Matplotlib, Seaborn) in a Jupyter Notebook, I cleaned the data, explored sales trends, and segmented customers with RFM analysis.
 
 🔍 What the data showed:
 
-• Seasonality is everything: revenue peaked in November (£1.45m), and
-  Sep–Nov produced ~35% of annual revenue.
-• Champions drive the business: 23.8% of identified customers generated
-  65.3% of identified revenue.
-• Repeat customers produced 92.8% of identified revenue — retention beats
-  acquisition here.
-• The UK was 85.1% of revenue. Germany had a broader customer base
-  (94 customers) than the Netherlands (9), making it the safer growth market.
-• The #2 "best-selling" product earned £168k from a single invoice — a
-  reminder that revenue rankings without context can mislead.
+• Seasonality is everything: revenue peaked in November (£1.45m), and Sep–Nov produced ~35% of annual revenue.
+• Champions drive the business: 23.8% of identified customers generated 65.3% of identified revenue.
+• Repeat customers produced 92.8% of identified revenue — retention beats acquisition here.
+• The UK was 85.1% of revenue. Germany had a broader customer base (94 customers) than the Netherlands (9), making it the safer growth market.
+• The #2 "best-selling" product earned £168k from a single invoice — a reminder that revenue rankings without context can mislead.
 
-🧪 Coming from a Software QA background, I treated the dataset like a system
-under test: 24.9% of rows were missing a CustomerID, there were 5,268 exact
-duplicates, and cancellations totalled £476k. Documenting those issues —
-instead of hiding them — made every conclusion more honest.
+🧪 Coming from a Software QA background, I treated the dataset like a system under test: 24.9% of rows were missing a CustomerID, there were 5,268 exact duplicates, and cancellations totalled £476k. Documenting those issues — instead of hiding them — made every conclusion more honest.
 
-The full project (executed notebook, reusable Python scripts, charts and a
-learning guide) is on my GitHub: [add repository link after publishing]
+The full project (executed notebook, reusable Python scripts, charts and a learning guide) is on my GitHub: https://github.com/Osaba31/ecommerce-sales-customer-insights
 
 Next, I want to extend this with cohort retention and market-basket analysis.
 
-#DataScience #Python #Pandas #DataAnalysis #CustomerAnalytics #RFM
-#MachineLearning #Berlin #WomenInTech #LearningInPublic
+#DataScience #Python #Pandas #DataAnalysis #CustomerAnalytics #RFM #MachineLearning #Berlin #WomenInTech #LearningInPublic
 
 ## Before posting — checklist
 
-- [ ] Publish the GitHub repository first, then paste its link into the post.
+- [x] GitHub repository published and link inserted (verified live).
+- [x] Every number checked against the executed notebook / README.
 - [ ] Read the post aloud; adjust anything that does not sound like you.
-- [ ] Confirm every number against the README (they match the executed
-      notebook as of this draft).
-- [ ] Attach the screenshots below in order; add alt text.
+- [ ] Attach the three images below in order; add the alt text.
+- [ ] Post on a weekday morning (Berlin time); reply to comments with one
+      extra detail each (e.g. Germany vs Netherlands customer base).
 
-## Screenshots to attach (in this order)
+## Images to attach (in this order)
 
 1. **`visuals/01_monthly_revenue_trend.png`** — the seasonality story; the
    partial-December caveat is already annotated on the chart.
@@ -61,10 +50,3 @@ Next, I want to extend this with cohort retention and market-basket analysis.
    single-invoice outlier; supports the "numbers not to trust" hook.
    Alt text: "Top 10 products by revenue, with Paper Craft highlighted as
    revenue from a single invoice."
-4. Optional 4th: a screenshot of the notebook's cleaning table or the GitHub
-   README header, to show the reproducible project structure.
-
-Tip: LinkedIn crops images in the feed — these charts are 2000×1120-ish with
-large titles, so the key message survives cropping. Post on a weekday
-morning (Berlin time) and reply to comments with one extra detail each
-(e.g. the Germany vs Netherlands customer-base point).
